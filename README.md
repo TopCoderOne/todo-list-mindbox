@@ -3,7 +3,7 @@
 ## Команды
 1. Клонировать репозиторий:
     ```bash
-        git clone https://github.com/Alpha3625/todos.git
+        git clone https://github.com/TopCoderOne/todo-list-mindbox.git
     ```
 
 2. Установить необходимые пакеты:
@@ -34,7 +34,7 @@
 
 ## 🔗 Github Pages
 
-[Live link](https://topcoderone.github.io/todo-list-mindbox/)
+[Live link](https://todo-list-mindbox-psi.vercel.app/)
 
 ## 📸 Screenshots
 
